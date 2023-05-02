@@ -1,6 +1,7 @@
 # Content
  * [MAUI]
- * [IHttpClientFactory](IHttpClientFactory)
+ * [IHttpClientFactory]
+
 
 # MAUI Android development machine setup
 
