@@ -1,5 +1,3 @@
-## Text completion 1.
-
 The next code demonstrates how to give a simple instruction (prompt). The whole answer generated on the OpenAI side remotelly,
 than the answer will send in a response.
 
