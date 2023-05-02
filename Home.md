@@ -134,3 +134,15 @@ for the HttpClient in some special cases, for example, if you want to override s
 There is a built-in logging feature, just for testing and debugging purposes, called LogRequestsAndResponses,
 which persists all of requests and responses in a folder (LogRequestsAndResponsesFolder). With this feature,
 you can check the low level messages. I do not recommend to use it in production environment.
+
+
+## Examples
+
+If you would like to learn more about the API capabilities, please visit https://platform.openai.com/docs/api-reference
+If you need to generate an API key, please visit: https://platform.openai.com/account/api-keys
+
+I have created a playground, which is part of this solution. It covers all of the features, which this library provides.
+Feel free to run through these examples and play with the settings.
+
+Also here is the OpenAI playground, where you can also find examples about the usage:
+https://platform.openai.com/playground/p/default-chat?lang=node.js&mode=complete&model=text-davinci-003
