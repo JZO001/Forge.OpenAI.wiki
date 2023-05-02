@@ -1,5 +1,3 @@
-## Chat completion
-
 The next code demonstrates how the latest chat function works. Given a chat conversation, the model will return a chat completion response.
 ```c#
 static async Task Main(string[] args)
