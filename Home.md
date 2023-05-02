@@ -177,6 +177,7 @@ https://platform.openai.com/playground/p/default-chat?lang=node.js&mode=complete
 Setup the service with Azure-OpenAI provider, you need to specify the name of your Azure OpenAI resource as well as your model deployment id.
 
 Prerequisites: https://learn.microsoft.com/en-us/azure/cognitive-services/openai/quickstart?tabs=command-line&pivots=programming-language-studio
+
 Documentation: https://learn.microsoft.com/en-us/azure/cognitive-services/openai/reference
 
 Example: https://github.com/JZO001/Forge.OpenAI/blob/main/Playgrounds/Azure-OpenAI_Setup_Example/Program.cs
