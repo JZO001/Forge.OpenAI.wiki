@@ -1,3 +1,6 @@
+WARNING! - This is a legacy feature of OpenAI, it will be shut down on January 4th, 2024.
+Check more information: https://platform.openai.com/docs/api-reference/completions
+
 The last example in this topic demonstrates, how you can receive an answer in streamed mode also.
 
 This version works with IAsyncEnumerable. It is not supported in older .NET versions.
