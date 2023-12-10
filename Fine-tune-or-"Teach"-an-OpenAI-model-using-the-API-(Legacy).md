@@ -1,3 +1,7 @@
+WARNING! - This is a legacy feature of OpenAI, it will be shut down on January 4th, 2024. Check more information:
+https://platform.openai.com/docs/api-reference/fine-tunes
+
+
 Manage fine-tuning jobs to tailor a model to your specific training data.
 
 More info: https://platform.openai.com/docs/api-reference/fine-tunes
