@@ -1,3 +1,6 @@
+WARNING! - This is a legacy feature of OpenAI, it will be shut down on January 4th, 2024.
+Check more information: https://platform.openai.com/docs/api-reference/completions
+
 The next example demonstrates, how you can receive an answer in streamed mode. Streamed mode means, you will get the generated answer
 in pieces and not in one packages like in the previous example. Because of generating an answer takes time, it can be useful,
 if you see the result in the meantime. The process also can be cancelled.
