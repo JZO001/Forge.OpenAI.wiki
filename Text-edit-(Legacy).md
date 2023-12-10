@@ -1,3 +1,6 @@
+WARNING! - This is a legacy feature of OpenAI, it will be shut down on January 4th, 2024. 
+Check more information: https://platform.openai.com/docs/api-reference/edits
+
 Edit a text means something like that we ask the model to fix an incorrect sentence for example.
 
 ```c#
