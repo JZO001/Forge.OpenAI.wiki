@@ -1,3 +1,6 @@
+WARNING! - This is a legacy feature of OpenAI, it will be shut down on January 4th, 2024.
+Check more information: https://platform.openai.com/docs/api-reference/completions
+
 The next code demonstrates how to give a simple instruction (prompt). The whole answer generated on the OpenAI side remotelly,
 than the answer will send in a response.
 
